@@ -89,7 +89,7 @@ If you use this software, please cite it with the metadata in [`CITATION.cff`](C
 
 ## License
 
-No license has been chosen yet. Until a LICENSE file is added, all rights are reserved by the author.
+AgnosticFL is licensed under the Apache License, Version 2.0; see [`LICENSE`](LICENSE). Copyright 2026 The AgnosticFL Authors ([`NOTICE`](NOTICE)).
 
 ## Acknowledgements
 

@@ -1,11 +1,12 @@
 [build-system]
-requires = ["setuptools>=68"]
+requires = ["setuptools>=77"]
 build-backend = "setuptools.build_meta"
 
 [project]
 name = "v6-flhub"
 version = "0.1.0"
 description = "AgnosticFL vantage6 algorithm (train one local round with flhub_core)"
+license = "Apache-2.0"
 requires-python = ">=3.11"
 dependencies = ["flhub-core", "vantage6-algorithm-tools"]
 

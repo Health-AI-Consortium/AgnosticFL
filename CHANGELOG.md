@@ -8,6 +8,7 @@ Easier to read and to use; no change in what the hub, the adapters, `flhub_core`
 
 ### Added
 
+- License: the repository is licensed under the Apache License, Version 2.0. New files `LICENSE` (the license text) and `NOTICE` (copyright: The AgnosticFL Authors); every `pyproject.toml` and `CITATION.cff` declare `Apache-2.0`, and the README and CONTRIBUTING.md name it. The four setuptools packages now need setuptools 77 or later to build, because of the license field.
 - `scripts/setup.sh`: the virtual environment with the pinned versions, read from `deploy/versions.env`; the README, the guides and continuous integration use it instead of their own copies of the install commands.
 - `--help` on every script in `deploy/` and `scripts/`: prints the script's header (purpose, arguments, environment variables).
 - One short README per deploy folder (`central`, `hospital-kit`, `nvflare-vm`, `vantage6-vm`, `flower-vm`) with the same five sections: prerequisites, install, start, status, stop.
