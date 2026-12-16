@@ -2,7 +2,7 @@
 
 All notable changes to this project. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/); versions follow [Semantic Versioning](https://semver.org/). The protocol has its own version (`flhub/0.1`, `flhub/0.2`, see [docs/protocol.md](docs/protocol.md)).
 
-## [Unreleased]
+## [0.3.1] - 2026-12-16
 
 Easier to read and to use; no change in what the hub, the adapters, `flhub_core`, the clients or the protocol do. The hospital-side training code is byte-identical to 0.3.0 (`flhub_core.code_version()` is unchanged).
 
@@ -113,6 +113,7 @@ The first study stage: one FedAvg hub across NVFlare, vantage6 and Flower.
 - The adapter conformance suite (7 tests) and unit tests.
 - Install, start, stop and status scripts for a four-machine testbed.
 
+[0.3.1]: https://github.com/Health-AI-Consortium/AgnosticFL/releases/tag/v0.3.1
 [0.2.2]: https://github.com/Zare2001/AgnosticFL/compare/v0.2.1...v0.2.2
 [0.2.1]: https://github.com/Zare2001/AgnosticFL/compare/v0.2.0...v0.2.1
 [0.2.0]: https://github.com/Zare2001/AgnosticFL/compare/v0.1.0...v0.2.0
