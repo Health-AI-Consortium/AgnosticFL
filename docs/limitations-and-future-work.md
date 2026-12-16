@@ -55,7 +55,6 @@ Not tested with Flower: certificate renewal without a SuperLink restart, signed 
 
 | Item | Status |
 |---|---|
-| [`clients/flower/pyproject.toml`](../clients/flower/pyproject.toml) declares `license = "Apache-2.0"` as Flower app metadata, while no license has been chosen for this repository ([README](../README.md#license)) | kept as is until the author chooses a license |
 | [`scripts/equivalence_check.py`](../scripts/equivalence_check.py) stops on run directories written by the current orchestrator: its file pattern also matches the aggregator-state files `rNNNN.state.safetensors` | use `python -m hub.sim --compare <run dir>`, which compares the recorded hashes; fixing the script is a code change |
 | The vantage6 adapter supports only unencrypted collaborations (it calls `setup_encryption(None)`) | needs an adapter change |
 | The figure `e4a_peak_rss_vs_payload.png` labels its axis MB; the larger study's report at its tag writes GB for values in MiB / 1000 | the documentation uses MiB and GiB; the values are MiB |
@@ -72,7 +71,7 @@ In order of priority:
 4. Methods. More seeds on the real system; a wider tuning grid, with server learning rates per model size and participation level; longer runs of larger models; federated evaluation at the sites; robust aggregators; client control variates (SCAFFOLD).
 5. Infrastructure. Heterogeneous hardware with the tolerance mode, real wide-area links, the hub on a separate host from the framework servers, and a pilot with real hospitals, data-quality checks and a governance model for the hub operator.
 6. More frameworks through the same adapter contract ([adding a framework](adding-a-framework.md)).
-7. Packaging. Published packages for `flhub_core` and the hub, and a license.
+7. Packaging. Published packages for `flhub_core` and the hub.
 
 ## Draft upstream reports
 

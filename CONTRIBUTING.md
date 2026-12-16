@@ -1,6 +1,6 @@
 # Contributing
 
-Thank you for your interest. No license has been chosen for this repository yet (see the [README](README.md#license)), so please open an issue to discuss a change before you send a larger pull request.
+Thank you for your interest. The repository is licensed under the Apache License, Version 2.0 ([`LICENSE`](LICENSE)); contributions are accepted under the same license. Please open an issue to discuss a change before you send a larger pull request.
 
 ## Development setup
 
